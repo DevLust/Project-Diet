@@ -9,6 +9,13 @@ dist/
 web-build/
 expo-env.d.ts
 
+# IDE / OS
+.idea/
+.vscode/*
+!.vscode/extensions.json
+Thumbs.db
+Desktop.ini
+
 # Native
 .kotlin/
 *.orig.*
